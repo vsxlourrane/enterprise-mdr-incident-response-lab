@@ -1,37 +1,117 @@
-# Enterprise MDR Incident Response Lab
+🚨 Enterprise MDR — Incident Response Lifecycle Lab
+📌 Overview
 
-Author: Lourrane Xavier
+This project simulates a real-world enterprise phishing attack investigation, demonstrating the full Incident Response Lifecycle performed by a Blue Team Analyst within a Managed Detection and Response (MDR) environment.
 
-Role: Junior MDR Analyst
+The lab follows industry best practices based on the NIST Incident Response Framework, including detection, analysis, containment, eradication, and documentation.
 
----
+This project was created as part of my professional cybersecurity portfolio.
 
-## Objective
+🎯 Objectives
 
-Demonstrate real-world MDR skills including:
+• Demonstrate hands-on Incident Response skills
+• Simulate real SOC / MDR operations
+• Practice phishing investigation
+• Develop professional incident documentation
+• Showcase Blue Team capabilities to employers
 
-• Alert triage
-• Incident investigation
-• IOC analysis
-• MITRE ATT&CK mapping
+🧠 Incident Scenario
+
+A suspicious phishing email was reported by a user inside the enterprise environment.
+
+As the Incident Response Analyst, I performed:
+
+• Email analysis
+• Evidence collection
+• IOC identification
 • Incident classification
-• Containment and response
+• Containment actions
+• Incident documentation
+• Runbook creation
 
----
+🔄 Incident Response Lifecycle (NIST)
 
-## Tools Used
+This lab covers:
 
-• Microsoft Sentinel
-• Windows Event Viewer
-• KQL Queries
-• MITRE ATT&CK Framework
+1. Preparation
 
----
+Defined procedures and documentation structure.
 
-## Incident Type
+2. Detection and Analysis
 
-RDP Unauthorized Access
+Identified phishing indicators and analyzed evidence.
 
-Severity: High
+3. Containment
 
-Status: Escalated
+Simulated actions to prevent further compromise.
+
+4. Eradication
+
+Removed identified threats.
+
+5. Recovery
+
+Documented recovery recommendations.
+
+6. Lessons Learned
+
+Created runbook and incident summary.
+
+📂 Project Structure
+enterprise-mdr-incident-response-lab/
+
+incident-summary.md
+
+phishing-runbook.md
+
+incident-report.md
+
+evidence/
+🔎 Skills Demonstrated
+
+Incident Response
+
+Phishing Analysis
+
+Threat Detection
+
+Threat Intelligence
+
+SOC Operations
+
+Blue Team Operations
+
+Cybersecurity Documentation
+
+Security Investigation
+
+IOC Analysis
+
+🛠 Tools Used
+
+Markdown
+
+GitHub
+
+Security Analysis Methodology
+
+Threat Investigation Techniques
+
+📊 Key Deliverables
+
+✔ Incident Summary
+✔ Incident Report
+✔ Phishing Runbook
+✔ Evidence Documentation
+
+💼 Role
+
+Incident Response Analyst (Simulated)
+
+👩‍💻 Author
+
+Lourane Xavier
+
+Cybersecurity Analyst | Blue Team | Incident Response
+
+📍 Brazil
