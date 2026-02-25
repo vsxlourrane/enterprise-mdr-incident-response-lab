@@ -1,0 +1,5 @@
+SecurityEvent
+
+| where EventID == 4624
+
+| where LogonType == 10
